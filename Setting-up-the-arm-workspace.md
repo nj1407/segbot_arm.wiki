@@ -1,4 +1,3 @@
-#Setting up
 
 1. Setup main bwi workspace using the following instructions: https://github.com/utexas-bwi/bwi
 
