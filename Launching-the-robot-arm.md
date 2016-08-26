@@ -8,3 +8,4 @@
 6. Check in a separate terminal if the xtion topics are running: <br> <code> rostopic list | grep "xtion" </code>
 7. Then launch the arm running: <code> roslaunch segbot_arm_launch segbot_v2.arm.launch </code>
 8. Look in rviz to insure that no errors have occurred and localize the robot
+9. Check if the arm is back drive able by pushing it to see if it launched correctly 
