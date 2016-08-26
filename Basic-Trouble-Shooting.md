@@ -1,4 +1,4 @@
-#Basic Trouble Shooting
+
 Some reasons the arm occasionally fails to launch do to it hanging on the xtion. So try unplugging the xtion and plunging it back into different USB ports, killing the launch files and relaunching them. 
 If these fail try launch the arm directly running 
 <code> roslaunch jaco_driver mico_arm.launch </code> 
