@@ -1,4 +1,3 @@
-#Launching the robot arm 
 
 1. Every time you start working with the robot, you should disconnect it from charging at the wall. Find the white connector from the battery charger and disconnect the battery. Please detach by holding the connectors only, and don't pull the connection apart using the wires as they may break off. 
 2. Start the laptop and login
